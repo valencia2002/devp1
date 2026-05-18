@@ -7,7 +7,7 @@ on:
 
 env:
   AWS_REGION: us-east-1
-  ECR_REPOSITORY: 751193400955.dkr.ecr.us-east-1.amazonaws.com/joseph       # el nombre que pusiste en ECR
+  ECR_REPOSITORY: joseph     # el nombre que pusiste en ECR
 
 jobs:
   build-and-push:
